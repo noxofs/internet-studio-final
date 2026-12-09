@@ -63,4 +63,5 @@ img {
 
 .wiggle {
 	animation: wiggle1 0.2s ease-in-out;
+	animation: wiggle2 0.2s ease-in-out;
 }
