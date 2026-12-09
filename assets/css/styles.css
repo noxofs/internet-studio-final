@@ -44,3 +44,23 @@ img {
 	height: 100%;
 	width: 100%;
 }
+
+@keyframes wiggle1 {
+	0% {transform: rotate(0deg);}
+	25% {transform: rotate(-5deg);}
+	50% {transform: rotate(5deg);}
+	75% {transform: rotate(-5deg);}
+	100% {transform: rotate(5deg);}
+}
+
+@keyframes wiggle2 {
+	0% {transform: rotate(0deg);}
+	25% {transform: rotate(5deg);}
+	50% {transform: rotate(-5deg);}
+	75% {transform: rotate(5deg);}
+	100% {transform: rotate(-5deg);}
+}
+
+.wiggle {
+	animation: wiggle1 0.2s ease-in-out;
+}
