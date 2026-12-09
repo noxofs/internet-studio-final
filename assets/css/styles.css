@@ -7,8 +7,14 @@ h1 {
   color: #053b2d;
   text-align: center;
   margin-top: 5%;
+  margin-bottom: 5%;
 }
 
 body {
 	background-color: #6bb3a1;
+}
+
+img {
+	width: 30%;
+	height: auto;
 }
