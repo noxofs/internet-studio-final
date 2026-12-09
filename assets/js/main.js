@@ -1,16 +1,10 @@
 // main.js
 
 let clickable = document.getElementById('clickable');
-let rotateleft = document.getElementById('rotateleft');
-let rotateright = document.getElementById('rotateright');
+let rotate = document.getElementById('wiggle');
 
-function rotate_1() {
+function the_wiggle() {
     // placeholder
 }
 
-function rotate_2() {
-    // placeholder
-}
-
-clickable.addEventListener("click", rotate_1)
-clickable.addEventListener("click", rotate_2)
+clickable.addEventListener("click", the_wiggle)
